@@ -31,7 +31,7 @@ This application includes the following key functionalities:
 * **Responsive Design:** Optimized layout for seamless viewing across desktops, tablets, and mobile devices.
 * **Course Card Component:** Reusable component to display key information (title, description, image) for each course.
 * **Feature 4:** (e.g., "Add to Wishlist" functionality with local storage.)
-* ** Feature 5:** (e.g., "Toast notifications for user feedback.")
+* **Feature 5:** (e.g., "Toast notifications for user feedback.")
 
 ---
 
